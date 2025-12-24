@@ -1,0 +1,66 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/logs/logs",
+    "pages/index1/index1",
+    "pages/index2/index2",
+    "pages/index3/index3",
+    "pages/index4/index4",
+    "pages/page1/page1",
+    "pages/page0/page0",
+    "pages/map/map",
+    "pages/message/message",
+    "pages/change/change",
+    "pages/order/order"
+  ],
+    "tabBar": {
+      "list": [
+        {
+          "pagePath": "pages/index/index",
+          "iconPath": "pages/images/首页.png",
+          "selectedIconPath": "pages/images/首页.png",
+          "text": "首页"
+        },
+        {
+          "pagePath": "pages/index1/index1",
+          "iconPath": "pages/images/商家.png",
+          "selectedIconPath": "pages/images/话题.png",
+          "text": "商家"
+        },
+        {
+          "pagePath": "pages/index2/index2",
+          "iconPath": "pages/images/发布.png",
+          "selectedIconPath": "pages/images/发布.png",
+          "text": "发布"
+        },
+        {
+          "pagePath": "pages/index3/index3",
+          "iconPath": "pages/images/应聘.png",
+          "selectedIconPath": "pages/images/应聘.png",
+          "text": "应聘"
+        },
+        {
+          "pagePath": "pages/index4/index4",
+          "iconPath": "pages/images/我的.png",
+          "selectedIconPath": "pages/images/我的.png",
+          "text": "我的"
+        }
+      ]
+    },
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "一小时灵活就业",
+    "navigationBarBackgroundColor": "#34aada",
+    "navigationStyle": "custom",
+    "enablePullDownRefresh": true
+  },
+  "style": "v2",
+  "componentFramework": "glass-easel",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "requiredPrivateInfos": [
+    "getLocation",
+    "chooseLocation"
+    ]
+}
+
